@@ -1,0 +1,4 @@
+[submodule "stable-fluids"]
+	path = stable-fluids
+	url = git@github.com:GregTJ/stable-fluids.git
+	ignore = untracked
